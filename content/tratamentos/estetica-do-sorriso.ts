@@ -10,7 +10,7 @@ export const esteticaDoSorriso: Tratamento = {
     'Ajuste de proporção, contorno e cor, planejado digitalmente e testado em ensaio na boca antes de qualquer desgaste definitivo.',
   intro: [
     'Estética do sorriso em Suzano é o conjunto de tratamentos que ajusta cor, formato, tamanho e proporção dos dentes e da gengiva para que o sorriso fique harmônico com o rosto. Também é chamada de harmonização do sorriso. Na clínica da Dra. Michele Herreira, o ponto de partida não é um procedimento pronto, e sim a queixa do paciente: o que incomoda ao sorrir, ao se ver em fotos, ao falar.',
-    'A partir dessa conversa e do exame, é montado um plano que pode combinar clareamento, resina, lentes de contato dental ou facetas, cirurgia de gengiva e ortodontia.',
+    'A partir dessa conversa e do exame, é montado um plano que pode combinar clareamento, resina, lentes de contato dental ou facetas, cirurgia de gengiva e [aparelho dentário](/aparelho-dentario).',
   ],
   imagem: {
     src: '/img/michele.png',
@@ -111,7 +111,7 @@ export const esteticaDoSorriso: Tratamento = {
   casos: ['caso-2'],
   casosMontados: ['exemplo-3'],
   destaque: 'caso-2',
-  relacionados: ['lente-de-contato-dental', 'clareamento-dental', 'protese-dentaria'],
+  relacionados: ['lente-de-contato-dental', 'clareamento-dental', 'aparelho-dentario'],
   mensagem: 'estética do sorriso',
   procedimento: {
     naoInvasivo: true,
@@ -119,5 +119,5 @@ export const esteticaDoSorriso: Tratamento = {
       'Planejamento digital do sorriso, ensaio em resina provisória e execução das etapas aprovadas (clareamento, resina, lentes, gengivoplastia).',
     acompanhamento: 'Revisões periódicas com polimento de restaurações e controle da gengiva.',
   },
-  atualizadoEm: '2026-10-27',
+  atualizadoEm: '2026-12-14',
 };

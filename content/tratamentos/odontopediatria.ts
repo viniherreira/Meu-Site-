@@ -110,7 +110,7 @@ export const odontopediatria: Tratamento = {
     },
   ],
   // Para os pais: a família costuma ser atendida na mesma clínica.
-  relacionados: ['implante-dentario', 'clareamento-dental', 'estetica-do-sorriso'],
+  relacionados: ['aparelho-dentario', 'clareamento-dental', 'estetica-do-sorriso'],
   artigo: 'com-que-idade-levar-o-bebe-ao-dentista',
   mensagem: 'odontopediatria (atendimento infantil)',
   procedimento: {
@@ -119,5 +119,5 @@ export const odontopediatria: Tratamento = {
       'Consultas preventivas com exame, orientação à família, limpeza e aplicação de flúor; tratamentos restauradores quando necessários.',
     acompanhamento: 'Retornos a cada seis meses, ou em intervalos menores conforme o risco de cárie.',
   },
-  atualizadoEm: '2026-10-27',
+  atualizadoEm: '2026-12-14',
 };

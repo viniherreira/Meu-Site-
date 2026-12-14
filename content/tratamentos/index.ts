@@ -5,6 +5,7 @@ import { proteseDentaria } from './protese-dentaria';
 import { lenteDeContatoDental } from './lente-de-contato-dental';
 import { clareamentoDental } from './clareamento-dental';
 import { esteticaDoSorriso } from './estetica-do-sorriso';
+import { aparelhoDentario } from './aparelho-dentario';
 import { odontopediatria } from './odontopediatria';
 import { cirurgiaOdontologica } from './cirurgia-odontologica';
 
@@ -16,6 +17,7 @@ export const tratamentos: Tratamento[] = [
   lenteDeContatoDental,
   clareamentoDental,
   esteticaDoSorriso,
+  aparelhoDentario,
   cirurgiaOdontologica,
   odontopediatria,
 ];

@@ -43,7 +43,7 @@ export const lenteDeContatoDental: Tratamento = {
     {
       titulo: 'Quando a lente não é a melhor opção',
       paragrafos: [
-        'Dentes muito projetados para fora, apinhamento importante e mordida desajustada geralmente pedem ortodontia antes. Bruxismo sem controle, gengiva inflamada e cáries também precisam ser tratados primeiro. Às vezes, um [clareamento dental](/clareamento-dental) ou ajustes em resina resolvem a queixa com menos intervenção — e isso é discutido na avaliação.',
+        'Dentes muito projetados para fora, apinhamento importante e mordida desajustada geralmente pedem [aparelho](/aparelho-dentario) antes. Bruxismo sem controle, gengiva inflamada e cáries também precisam ser tratados primeiro. Às vezes, um [clareamento dental](/clareamento-dental) ou ajustes em resina resolvem a queixa com menos intervenção — e isso é discutido na avaliação.',
       ],
     },
     {
@@ -128,5 +128,5 @@ export const lenteDeContatoDental: Tratamento = {
       'Planejamento digital, ensaio com resina provisória, preparo mínimo quando necessário e cimentação de lâminas de porcelana.',
     acompanhamento: 'Retorno para conferir a mordida e revisões periódicas; placa noturna para quem tem bruxismo.',
   },
-  atualizadoEm: '2026-11-10',
+  atualizadoEm: '2026-12-14',
 };

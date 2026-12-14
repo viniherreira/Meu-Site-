@@ -69,7 +69,7 @@ export const schemaClinica = UNIDADES.map((u, i) => ({
   '@type': 'Dentist',
   '@id': idUnidade(u, i),
   name: `${NOME_CLINICA} — Unidade ${u.cidade}`,
-  description: `Consultório odontológico em ${u.cidade} com implantes, carga imediata, prótese, estética do sorriso, cirurgia e odontopediatria.`,
+  description: `Consultório odontológico em ${u.cidade} com implantes, carga imediata, prótese, estética do sorriso, aparelho, cirurgia e odontopediatria.`,
   url: `${SITE_URL}${u.pagina ?? ''}`,
   image: [`${SITE_URL}/og-image.png`, `${SITE_URL}/img/img-dra.jpeg`],
   logo: `${SITE_URL}/icon.png`,
