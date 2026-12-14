@@ -1,8 +1,8 @@
 import Image from 'next/image';
-import { ArrowRight, Baby, Star } from 'lucide-react';
+import { ArrowRight, Baby, MapPin, Star } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
 import NumeroContador from './NumeroContador';
-import { WA_AGENDAR } from '@/lib/contato';
+import { HORARIO, WA_AGENDAR } from '@/lib/contato';
 
 const numeros = [
   { alvo: 1000, sufixo: '+', milhar: true, rotulo: 'Pacientes' },
@@ -35,15 +35,13 @@ export default function Hero() {
               className="section-heading"
               style={{ fontSize: 'clamp(2.7rem, 5.4vw, 4.6rem)' }}
             >
-              {/* A palavra-chave principal fica dentro do H1, com o visual do selo de antes */}
-              <span className="section-badge mb-7 flex">Dentista em Suzano</span>
-              Um sorriso saudável em{' '}
-              <span className="italic text-gold-dark">cada idade</span>.
+              Dentista em Suzano para{' '}
+              <span className="whitespace-nowrap italic text-gold-dark">cada idade</span>.
             </h1>
 
             <p className="mt-6 max-w-md text-[17px] leading-relaxed text-muted">
-              Implantes e reabilitação oral para adultos, odontopediatria e prevenção
-              para as crianças — com planejamento cuidadoso e acompanhamento até o fim.
+              A Dra. Michele Herreira atende no Centro de Suzano. Faz implantes, próteses
+              e estética do sorriso em adultos e cuida das crianças desde os 3 meses.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -64,6 +62,14 @@ export default function Hero() {
                 Ver casos clínicos
               </a>
             </div>
+            <a
+              href="#unidades"
+              className="mt-5 inline-flex items-center gap-2 text-sm text-muted transition-colors
+                         hover:text-gold-dark"
+            >
+              <MapPin size={15} className="shrink-0 text-gold-dark" aria-hidden="true" />
+              Centro de Suzano &middot; {HORARIO}
+            </a>
 
             {/* Números: o HTML já sai com o valor final; a contagem é só no navegador */}
             <dl className="mt-12 flex flex-wrap gap-x-10 gap-y-5 border-t border-dark/10 pt-7">

@@ -16,7 +16,7 @@ import {
 } from '@/lib/contato';
 
 const navegacao = [
-  { label: 'Início', href: '/' },
+  { label: 'Dentista em Suzano', href: '/' },
   { label: 'A doutora', href: '/sobre' },
   { label: 'Dentista em Ferraz de Vasconcelos', href: '/dentista-em-ferraz-de-vasconcelos' },
   { label: 'Blog', href: '/blog' },
