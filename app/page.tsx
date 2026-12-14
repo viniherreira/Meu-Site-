@@ -9,15 +9,17 @@ import Differentials from '@/components/Differentials';
 import Gallery from '@/components/Gallery';
 import About from '@/components/About';
 import Unidades from '@/components/Unidades';
+import Faq from '@/components/Faq';
 import CTASection from '@/components/CTASection';
 import InstagramCTA from '@/components/InstagramCTA';
 import { artigos } from '@/content/blog';
+import { faqHome } from '@/content/faq-home';
 import { metadataPagina } from '@/lib/seo';
 
 export const metadata = metadataPagina({
   title: 'Dentista em Suzano | Dra. Michele Herreira Odontologia',
   description:
-    'Implantes, carga imediata, estética do sorriso e odontopediatria em Suzano, com mais de 25 anos de experiência. Agende sua avaliação.',
+    'Dentista no Centro de Suzano com mais de 25 anos de experiência: implantes, próteses, estética e odontopediatria. Segunda a sexta, até as 20h.',
   path: '/',
   absoluto: true,
 });
@@ -35,14 +37,16 @@ export default function HomePage() {
       <Differentials />
       <Gallery />
       <About />
-      <Unidades />
+      <Unidades titulo="Dentista no Centro de Suzano e em Ferraz" />
 
-      <section className="section-py bg-cream">
+      <Faq perguntas={faqHome} titulo="Antes de marcar com um dentista em Suzano" />
+
+      <section className="section-py bg-white">
         <div className="container-main">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <div className="max-w-xl">
               <span className="section-badge mb-5">Blog</span>
-              <h2 className="section-heading text-4xl lg:text-5xl">Dúvidas frequentes, respondidas</h2>
+              <h2 className="section-heading text-4xl lg:text-5xl">Para ler antes da consulta</h2>
             </div>
             <Link href="/blog" className="text-sm font-medium text-gold-dark hover:text-gold-deep">
               Ver todos os artigos
@@ -54,7 +58,7 @@ export default function HomePage() {
                 <Link
                   href={`/blog/${a.slug}`}
                   className="group flex h-full flex-col justify-between gap-6 rounded-xl border
-                             border-border bg-surface p-6 transition-colors hover:border-gold/60"
+                             border-border bg-cream p-6 transition-colors hover:border-gold/60"
                 >
                   <span>
                     <span className="block font-cormorant text-2xl leading-snug text-dark">{a.titulo}</span>
@@ -76,7 +80,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <InstagramCTA />
+      <InstagramCTA fundo="creme" />
 
       <CTASection />
     </PageShell>

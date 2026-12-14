@@ -7,7 +7,7 @@ import type { Tratamento } from '@/content/tipos';
 
 // Data da última mudança real de conteúdo — não usar new Date(), senão toda
 // build diz ao Google que tudo mudou.
-const ATUALIZADO_EM = '2026-11-10';
+const ATUALIZADO_EM = '2026-12-14';
 
 /** Foto do topo + casos antes/depois de cada tratamento (sitemap de imagens). */
 function imagensDoTratamento(t: Tratamento) {
