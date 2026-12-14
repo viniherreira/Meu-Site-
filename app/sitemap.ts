@@ -27,6 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     pagina('', ATUALIZADO_EM, 1, casosMontados.map((c) => `${SITE_URL}${c.src}`)),
     ...tratamentos.map((t) => pagina(`/${t.slug}`, t.atualizadoEm, 0.9, imagensDoTratamento(t))),
+    pagina('/dentista-em-ferraz-de-vasconcelos', '2026-12-14', 0.9, [`${SITE_URL}/img/img-dra.jpeg`]),
     pagina('/sobre', '2026-10-27', 0.7),
     pagina('/contato', '2026-10-28', 0.8),
     pagina('/blog', '2026-10-27', 0.6),
