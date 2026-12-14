@@ -1,13 +1,13 @@
 import Image from 'next/image';
-import { ArrowRight, Baby, MapPin, Star } from 'lucide-react';
+import { ArrowRight, Baby, MapPin } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
 import NumeroContador from './NumeroContador';
-import { HORARIO, WA_AGENDAR } from '@/lib/contato';
+import { HORARIO, UNIDADES, WA_AGENDAR } from '@/lib/contato';
 
 const numeros = [
   { alvo: 1000, sufixo: '+', milhar: true, rotulo: 'Pacientes' },
   { alvo: 25, sufixo: '+', milhar: false, rotulo: 'Anos de experiência' },
-  { alvo: 98, sufixo: '%', milhar: false, rotulo: 'Satisfação' },
+  { alvo: UNIDADES.length, sufixo: '', milhar: false, rotulo: 'Unidades' },
 ];
 
 /**
@@ -117,21 +117,6 @@ export default function Hero() {
               <p className="text-[10px] uppercase tracking-wider text-muted">Registro</p>
               <p className="font-cormorant text-xl leading-none text-dark">CRO-SP</p>
               <p className="text-sm font-medium text-gold-dark">71275</p>
-            </div>
-
-            {/* Card: satisfação */}
-            <div
-              className="absolute -right-3 bottom-24 animate-flutuar rounded-2xl border border-border
-                         bg-surface/95 px-4 py-3 shadow-lg backdrop-blur-sm [animation-delay:1.2s]
-                         lg:-right-6"
-            >
-              <div className="mb-1 flex gap-0.5">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} size={12} className="fill-gold text-gold" aria-hidden="true" />
-                ))}
-              </div>
-              <p className="font-cormorant text-xl leading-none text-dark">98%</p>
-              <p className="text-xs text-muted">Satisfação</p>
             </div>
 
             {/* Card: odontopediatria */}
