@@ -29,6 +29,8 @@ export type Unidade = {
   linha: string;
   mapsEmbed: string;
   mapsRota: string;
+  /** Página própria da unidade no site, quando existe. */
+  pagina?: string;
 };
 
 function unidade(u: Omit<Unidade, 'linha' | 'mapsEmbed' | 'mapsRota'>): Unidade {
@@ -67,6 +69,7 @@ export const UNIDADES: Unidade[] = [
     cep: '08500-010',
     // Ponto que o próprio embed do Google Maps devolve para este endereço.
     geo: { lat: -23.5417222, lng: -46.3685629 },
+    pagina: '/dentista-em-ferraz-de-vasconcelos',
   }),
 ];
 
@@ -88,6 +91,12 @@ export const WA_AGENDAR = whatsapp(
 export const WA_TRATAMENTOS = whatsapp(
   'Olá! Vim pelo site e gostaria de saber mais sobre os tratamentos.'
 );
+
+export function waUnidade(cidade: string) {
+  return whatsapp(
+    `Olá! Vim pelo site e gostaria de agendar uma avaliação na unidade de ${cidade}.`
+  );
+}
 
 export function waSobreTratamento(tratamento: string) {
   return whatsapp(`Olá! Vim pelo site e gostaria de saber mais sobre ${tratamento}.`);

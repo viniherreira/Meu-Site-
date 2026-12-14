@@ -238,7 +238,16 @@ export default function PaginaTratamento({ t }: { t: Tratamento }) {
                   <li key={u.id} className="flex items-start gap-2.5">
                     <MapPin size={15} className="mt-0.5 shrink-0 text-gold-dark" aria-hidden="true" />
                     <span>
-                      <span className="block text-dark">Unidade {u.cidade}</span>
+                      {u.pagina ? (
+                        <Link
+                          href={u.pagina}
+                          className="block text-dark underline-offset-4 hover:text-gold-dark hover:underline"
+                        >
+                          Unidade {u.cidade}
+                        </Link>
+                      ) : (
+                        <span className="block text-dark">Unidade {u.cidade}</span>
+                      )}
                       {u.linha}
                     </span>
                   </li>

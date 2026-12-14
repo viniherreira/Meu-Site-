@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { MapPin, Navigation } from 'lucide-react';
 import { HORARIO, UNIDADES } from '@/lib/contato';
 
@@ -48,6 +49,14 @@ export default function Unidades({ titulo = 'Onde a Dra. Michele atende' }: { ti
                 <Navigation size={15} aria-hidden="true" />
                 Como chegar à unidade {u.cidade}
               </a>
+              {u.pagina && (
+                <Link
+                  href={u.pagina}
+                  className="mt-4 block text-[15px] text-gold-dark underline-offset-4 hover:underline"
+                >
+                  Atendimento na unidade {u.cidade}
+                </Link>
+              )}
             </article>
           ))}
         </div>

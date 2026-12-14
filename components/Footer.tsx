@@ -18,6 +18,7 @@ import {
 const navegacao = [
   { label: 'Início', href: '/' },
   { label: 'A doutora', href: '/sobre' },
+  { label: 'Dentista em Ferraz de Vasconcelos', href: '/dentista-em-ferraz-de-vasconcelos' },
   { label: 'Blog', href: '/blog' },
   { label: 'Unidades e como chegar', href: '/contato' },
   { label: 'Política de privacidade', href: '/privacidade' },
