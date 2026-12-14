@@ -102,7 +102,7 @@ export const clareamentoDental: Tratamento = {
   ],
   casosMontados: ['clareamento-1'],
   destaque: 'clareamento-1',
-  relacionados: ['lente-de-contato-dental', 'estetica-do-sorriso'],
+  relacionados: ['lente-de-contato-dental', 'estetica-do-sorriso', 'aparelho-dentario'],
   artigo: 'clareamento-dental-doi-mitos-e-verdades',
   mensagem: 'clareamento dental',
   procedimento: {
@@ -111,5 +111,5 @@ export const clareamentoDental: Tratamento = {
       'Aplicação de gel clareador à base de peróxido no consultório e/ou uso de moldeira individual em casa, com supervisão.',
     acompanhamento: 'Controle da sensibilidade durante o tratamento e manutenção periódica da cor.',
   },
-  atualizadoEm: '2026-11-10',
+  atualizadoEm: '2026-12-14',
 };
