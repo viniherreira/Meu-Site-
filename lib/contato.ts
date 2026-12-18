@@ -54,6 +54,7 @@ export const UNIDADES: Unidade[] = [
     cidade: 'Suzano',
     uf: 'SP',
     rua: 'Rua Portugal Freixo, 25',
+    complemento: 'Edifício Suzanbela, 1º andar',
     bairro: 'Centro',
     cep: '08674-170',
     // Coordenadas da Rua Portugal Freixo (OpenStreetMap). Conferir com o Google Meu Negócio.
